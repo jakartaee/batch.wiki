@@ -1,0 +1,74 @@
+= TCK Results Summary (JBatch v1.0.3 against TCK v1.0.2 )
+
+== Required Info 
+
+* *Statement of Acceptance of the terms of the EFTL:*
++
+We (IBM), in executing the TCK and producing this results summary, accept the terms of the EFTL.
+* *Product Name, Version and download URL (if applicable):*
++
+N/A - the implementation is tested outside of a "product".
+* *Implementation runtime Version(s) tested:*
++
+The former reference implementation, informally known as "jbatch", Version 1.0.3.
++
+Maven download links provided for https://repo1.maven.org/maven2/com/ibm/jbatch/com.ibm.jbatch.container/1.0.3/com.ibm.jbatch.container-1.0.3.jar[implementation] and https://repo1.maven.org/maven2/com/ibm/jbatch/com.ibm.jbatch.spi/1.0.3/com.ibm.jbatch.spi-1.0.3.jar[SPI] jars.  The project source repository is  https://github.com/WASdev/standards.jsr352.jbatch[here].
+* *Specification Name, Version and download URL:*
++
+Jakarta Batch, V1.0, with specification document https://github.com/jakartaee/specifications/blob/batch-1.0/batch/1.0/batch_1.0.pdf[here].
+* *TCK Version, digital SHA-256l fingerprint and download URL:*
++
+Jakarta Batch TCK Version 1.0.2 - available for official download https://download.eclipse.org/jakartabatch/tck/eftl/jakarta.batch.official.tck-1.0.2.zip[here], and also unofficially via Maven coordinates: `jakarta.batch:jakarta.batch.official.tck:1.0.2`.
++
+
+    SHA256:  019C3BDF3434C7434C4BA5B73136DEEFB36839426165054A228C893090AE538B
+
+
+* *Public URL of TCK Results Summary:*
++
+https://github.com/ee4j/batch-api/wiki/jbatch-v1.0.3-tck-v.1.0.2
+
+* *Any Additional Specification Certification Requirements:*
++
+N/A
+* *Java runtime used to run the implementation:*
++
+Java 8
++
+  $ java -version 
+  openjdk version "1.8.0_212"
+  OpenJDK Runtime Environment (build 1.8.0_212-b04)
+  OpenJDK 64-Bit Server VM (build 25.212-b04, mixed mode)
+
+* *Summary of the information for the certification environment, operating system, cloud, ...:*
++
+  $ uname -a
+  Linux skr 3.10.0-957.21.3.el7.x86_64 #1 SMP Fri Jun 14 02:54:29 EDT 2019 x86_64 x86_64 x86_64 GNU/Linux
+  
+  $ cat /etc/os-release
+  NAME="Red Hat Enterprise Linux Server"
+  VERSION="7.6 (Maipo)"
+
+* *A statement attesting that all TCK requirements have been met, including any compatibility rules:*
+
+On behalf of IBM, I confirm all TCK requirements and compatibility rules were met in the running of this TCK.
+
+
+== TCK Output Capture
+
+* *Results Summary:* 
+** **Signature Test**
+*** *Java Version(s) Tested:*  Java 8
+
+  STATUS:Passed.
+
+** **Implementation Test NG suite**
+
+   [testng] ===============================================
+   [testng] Jakarta Batch TCK SE
+   [testng] Total tests run: 152, Failures: 0, Skips: 0
+   [testng] ===============================================
+
+* **Notes:**
+** Instructions on how to duplicate this run are zipped up within the TCK zip itself, as file **how-to-run-tck-against-jbatch-script.sh**.
+** This detailed link:tck-results/jbatch/runlog-jbatch-v1.0.3-tck-v1.0.2.txt[execution log] is saved for reference.

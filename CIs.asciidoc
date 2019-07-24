@@ -1,0 +1,8 @@
+= Summary of Compatible Implementations (CI)
+
+== TCK v1.0.x
+
+=== "jbatch"  (the former Reference Implementation)
+
+* *CI Version Tested:*  v1.0.3,  *TCK Version Tested:*  v1.0.2
+** Results Summary link:jbatch-v1.0.3-tck-v.1.0.2[here].
