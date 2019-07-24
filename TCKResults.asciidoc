@@ -1,0 +1,28 @@
+= TCK Results
+
+In compliance with the  https://www.eclipse.org/legal/tck.php[Eclipse Foundation Technology Compatibility Kit License], we maintain this permanent record of successful executions of the Jakarta Batch TCK against Compatible Implementations (CIs),
+
+== Jakarta Batch TCK - Version 1.0.2 
+=== Compatible Implementations
+
+==== "jbatch"  (the former Reference Implementation)
+
+* *CI Version Tested:*  v1.0.3 
+* *Java Version(s) Tested:*  Java 8
+** Maven coordinates for https://repo1.maven.org/maven2/com/ibm/jbatch/com.ibm.jbatch.container/1.0.3/com.ibm.jbatch.container-1.0.3.jar[implementation] and https://repo1.maven.org/maven2/com/ibm/jbatch/com.ibm.jbatch.spi/1.0.3/com.ibm.jbatch.spi-1.0.3.jar[SPI] jars.
+* *Project Link:*  https://github.com/WASdev/standards.jsr352.jbatch
+* *Results Summary:* 
+** **Signature Test**
+
+  STATUS:Passed.
+
+** **Implementation Test NG suite**
+
+   [testng] ===============================================
+   [testng] Jakarta Batch TCK SE
+   [testng] Total tests run: 152, Failures: 0, Skips: 0
+   [testng] ===============================================
+
+* **Notes:**
+** Instructions on how to duplicate this run are zipped up within the TCK zip itself, as file **how-to-run-tck-against-jbatch-script.sh**.
+** This detailed link:tck-results/jbatch/runlog-jbatch-v1.0.3-tck-v1.0.2.txt[execution log] is saved for reference.
