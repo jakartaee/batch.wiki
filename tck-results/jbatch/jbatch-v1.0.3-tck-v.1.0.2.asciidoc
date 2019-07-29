@@ -21,7 +21,7 @@ Jakarta Batch, V1.0, with specification document https://github.com/jakartaee/sp
 Jakarta Batch TCK Version 1.0.2 - available for official download https://download.eclipse.org/jakartabatch/tck/eftl/jakarta.batch.official.tck-1.0.2.zip[here], and also unofficially via Maven coordinates: `jakarta.batch:jakarta.batch.official.tck:1.0.2`.
 +
 
-    SHA256:  019C3BDF3434C7434C4BA5B73136DEEFB36839426165054A228C893090AE538B
+    SHA256:  CD07AABA22BF01285176E6406268E9B822A101B79E5BD7D86170ED1A78E40427
 
 
 * *Public URL of TCK Results Summary:*
