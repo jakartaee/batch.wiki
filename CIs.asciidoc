@@ -5,4 +5,4 @@
 === "jbatch"  (the former Reference Implementation)
 
 * *CI Version Tested:*  v1.0.3,  *TCK Version Tested:*  v1.0.2
-** Results Summary link:jbatch-v1.0.3-tck-v.1.0.2[here].
+** Certification Request Issue https://github.com/eclipse-ee4j/batch-api/issues/5[here].
