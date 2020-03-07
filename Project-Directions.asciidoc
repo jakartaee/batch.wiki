@@ -26,24 +26,3 @@ At the same time, we try to transparently link to the old issues and discussions
 
 === Other Ways To Contribute 
 
-(The "Other" referes to the "everything else" except working on new spec/API features and corresponding TCK tests).  
-
-Refactoring, documenting, and otherwise improving the project.
-
-At this point the project has not collectively prioritized anything, so these are just ideas
-
-**Organization**
-
-* labels of api/tck issues
-* Reading through legacy issues to decide which ones to reopen
-
-**TCK**
-
-* convert to Arquillian?
-
-**Build/Doc**
-
-* Build/release - Set up real CI pipeline, (either the one used by other Jakarta projects or a new one).  Right now the release is manual, and nothing like Travis either.
-* Website -  e.g. the official EE4J Eclipse project page https://projects.eclipse.org/projects/ee4j.batch[here] and/or adding a github.io GitHub Pages site.
-* Spec doc issues - should we separate out the spec project, for easier issue tracking etc.?
-* Contributor's guide
