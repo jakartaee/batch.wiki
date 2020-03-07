@@ -22,7 +22,5 @@ At the same time, we try to transparently link to the old issues and discussions
 * Longer-term: what batch impl to use in Glassfish?
 * Back compatibility when expanding TCK, especially for function defined in 1.0 (which should have been tested).
 
-
-
 === Other Ways To Contribute 
-
+See https://github.com/eclipse-ee4j/batch-api/wiki/Ways-To-Contribute[here].
