@@ -1,5 +1,3 @@
-== Next Directions
-
 === Mission statement:  
 
    * Release Batch 2.0 Api/Spec/TCK as part of EE 9     
