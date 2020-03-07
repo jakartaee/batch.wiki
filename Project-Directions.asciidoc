@@ -1,14 +1,14 @@
-= Next Directions
+== Next Directions
 
-== Mission statement:  
+=== Mission statement:  
 
 * Release Batch 2.0 Api/Spec/TCK as part of EE 9     
 * Leverage interest in EE 9 to build momentum for an update with new Batch function (e.g. v2.1)
 
-== EE 9 Plan
+=== EE 9 Plan
 https://github.com/eclipse-ee4j/batch-api/issues/7
 
-== OFFICIAL ISSUES
+=== OFFICIAL ISSUES
 
 The ONLY official issues are here:
 
@@ -19,26 +19,25 @@ The implication here is that previously-opened issues on the former JSR 352 issu
 
 At the same time, we try to transparently link to the old issues and discussions where available.  See [[Legacy-Issues]] page.  We expect to discuss this more on the Jakarta Batch mailing list soon.
 
-== Ideas for Next Steps
+=== Ideas for Next Steps
 
 At this point the project has not collectively prioritized anything, so these are just ideas
 
-=== Organization
+**Organization**
 
-* labels of api/tck
+* labels of api/tck issues
 * Reading through legacy issues to decide which ones to reopen
 
-=== TCK
+**TCK**
 
 * convert to Arquillian?
 
-=== Other Ideas
+**Other Ideas**
 
-* Build/release - Set up real CI pipeline, (either the manual
-* Website, e.g. the official EE4J Eclipse project page [here](https://projects.eclipse.org/projects/ee4j.batch) and/or adding a github.io GitHub Pages site
+* Build/release - Set up real CI pipeline, (either the one used by other Jakarta projects or a new one).  Right now the release is manual, and nothing like Travis either.
+* Website -  e.g. the official EE4J Eclipse project page https://projects.eclipse.org/projects/ee4j.batch[here] and/or adding a github.io GitHub Pages site.
 
-=== Discussions We Need to Have
+**Discussions We Need to Have**
 
 * Longer-term: what batch impl to use in Glassfish?
 * Back compatibility when expanding TCK, especially for function defined in 1.0 (which should have been tested).
-
