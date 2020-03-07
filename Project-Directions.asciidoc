@@ -36,7 +36,7 @@ At this point the project has not collectively prioritized anything, so these ar
 * Website -  e.g. the official EE4J Eclipse project page https://projects.eclipse.org/projects/ee4j.batch[here] and/or adding a github.io GitHub Pages site.
 * Spec doc issues - should we separate out the spec project, for easier issue tracking etc.?
 
-**Discussions We Need to Have**
+=== Discussions Needed
 
 * Longer-term: what batch impl to use in Glassfish?
 * Back compatibility when expanding TCK, especially for function defined in 1.0 (which should have been tested).
