@@ -2,8 +2,8 @@
 
 === Mission statement:  
 
-* Release Batch 2.0 Api/Spec/TCK as part of EE 9     
-* Leverage interest in EE 9 to build momentum for an update with new Batch function (e.g. v2.1)
+   * Release Batch 2.0 Api/Spec/TCK as part of EE 9     
+   * Leverage interest in EE 9 to build momentum for an update with new Batch function (e.g. v2.1)
 
 === EE 9 Plan
 https://github.com/eclipse-ee4j/batch-api/issues/7
@@ -36,8 +36,10 @@ At this point the project has not collectively prioritized anything, so these ar
 
 * Build/release - Set up real CI pipeline, (either the one used by other Jakarta projects or a new one).  Right now the release is manual, and nothing like Travis either.
 * Website -  e.g. the official EE4J Eclipse project page https://projects.eclipse.org/projects/ee4j.batch[here] and/or adding a github.io GitHub Pages site.
+* Spec doc issues - should we separate out the spec project, for easier issue tracking etc.?
 
 **Discussions We Need to Have**
 
 * Longer-term: what batch impl to use in Glassfish?
 * Back compatibility when expanding TCK, especially for function defined in 1.0 (which should have been tested).
+
