@@ -41,7 +41,7 @@ At this point the project has not collectively prioritized anything, so these ar
 
 * convert to Arquillian?
 
-**Build/Doc*
+**Build/Doc**
 
 * Build/release - Set up real CI pipeline, (either the one used by other Jakarta projects or a new one).  Right now the release is manual, and nothing like Travis either.
 * Website -  e.g. the official EE4J Eclipse project page https://projects.eclipse.org/projects/ee4j.batch[here] and/or adding a github.io GitHub Pages site.
