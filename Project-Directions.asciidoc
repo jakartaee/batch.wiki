@@ -15,7 +15,7 @@ The ONLY official issues are here:
 
 The implication here is that previously-opened issues on the former JSR 352 issue tracker from the former JCP-based project, are NOT, at least for now, going to be automatically opened/re-opened on the new issue tracker backlog.
 
-At the same time, we try to transparently link to the old issues and discussions where available.  See [[Legacy-Issues]] page.  We expect to discuss this more on the Jakarta Batch mailing list soon.
+At the same time, we try to transparently link to the old issues and discussions where available.  See https://github.com/eclipse-ee4j/batch-api/wiki/Legacy-Issues[page].  We expect to discuss this more on the Jakarta Batch mailing list soon.
 
 === Ideas for Next Steps
 
