@@ -1,3 +1,38 @@
 = Jakarta Batch wiki
 
+== Mission statement:  
+* Release Batch 2.0 Api/Spec/TCK as part of EE 9 	
+* Leverage interest in EE 9 to build momentum for an update with new Batch function (e.g. v2.1)
+
+== EE 9 Plan
+https://github.com/eclipse-ee4j/batch-api/issues/7
+ 
+== OFFICIAL ISSUES 
+Officially, the only issues are here:
+1. API https://github.com/eclipse-ee4j/batch-api
+2. TCK https://github.com/eclipse-ee4j/batch-tck/
+
+Org
+	* labels of api/tck
+	* legacy issues
+
+		* guidance, not at the moment going to open them 1-by-1
+
+Other Ideas
+	* TCK - convert to Arquillian?
+	* Build/release - me, manual
+	* Website, https://projects.eclipse.org/projects/ee4j.batch/releases/2.0/plan  and/or like github.io GitHub  pages
+
+Big Issues
+	* Platform Glassfish impl
+	* Back compatibility when expanding TCK
+
+Links:
+	* 
+https://projects.eclipse.org/proposals/jakarta-batch
+	* 
+https://projects.eclipse.org/projects/ee4j.batch
+
+
+
 Link to link:TCKResults[TCK Results].
