@@ -25,21 +25,29 @@ We expect to discuss this more on the Jakarta Batch mailing list.
 At this point the project has not collectively prioritized anything, so these are just ideas 
 
 === Organization
+
 * labels of api/tck
 * Reading through legacy issues to decide which ones to reopen
 
 === TCK 
+
 * convert to Arquillian?
 
 === Other Ideas
+
 * Build/release - Set up real CI pipeline, (either the manual
 * Website, e.g. the official EE4J Eclipse project page [here](https://projects.eclipse.org/projects/ee4j.batch) and/or adding a github.io GitHub Pages site
 
-=== Directoins
-* Platform Glassfish impl
-* Back compatibility when expanding TCK
+=== Discussions We Need to Have
 
-=== Links:
-* https://projects.eclipse.org/proposals/jakarta-batch
-* https://projects.eclipse.org/projects/ee4j.batch
+* Longer-term: what batch impl to use in Glassfish? 
+* Back compatibility when expanding TCK, especially for function defined in 1.0 (which should have been tested).
+
+== Links:
+
+* https://projects.eclipse.org/projects/ee4j.batch[Project Home]
+* https://projects.eclipse.org/proposals/jakarta-batch[Original Jakarta Batch proposal]
+
+=== TCK Results:
+
 * Link to link:TCKResults[TCK Results].
