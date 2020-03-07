@@ -17,7 +17,18 @@ The implication here is that previously-opened issues on the former JSR 352 issu
 
 At the same time, we try to transparently link to the old issues and discussions where available.  See https://github.com/eclipse-ee4j/batch-api/wiki/Legacy-Issues[page].  We expect to discuss this more on the Jakarta Batch mailing list soon.
 
-=== Ideas for Next Steps
+=== Discussions Needed
+
+* Longer-term: what batch impl to use in Glassfish?
+* Back compatibility when expanding TCK, especially for function defined in 1.0 (which should have been tested).
+
+
+
+=== Other Ways To Contribute 
+
+(The "Other" referes to the "everything else" except working on new spec/API features and corresponding TCK tests).  
+
+Refactoring, documenting, and otherwise improving the project.
 
 At this point the project has not collectively prioritized anything, so these are just ideas
 
@@ -30,14 +41,9 @@ At this point the project has not collectively prioritized anything, so these ar
 
 * convert to Arquillian?
 
-**Other Ideas**
+**Build/Doc*
 
 * Build/release - Set up real CI pipeline, (either the one used by other Jakarta projects or a new one).  Right now the release is manual, and nothing like Travis either.
 * Website -  e.g. the official EE4J Eclipse project page https://projects.eclipse.org/projects/ee4j.batch[here] and/or adding a github.io GitHub Pages site.
 * Spec doc issues - should we separate out the spec project, for easier issue tracking etc.?
-
-=== Discussions Needed
-
-* Longer-term: what batch impl to use in Glassfish?
-* Back compatibility when expanding TCK, especially for function defined in 1.0 (which should have been tested).
-
+* Contributor's guide
