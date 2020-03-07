@@ -1,6 +1,6 @@
 = Jakarta Batch wiki
 
-* See link:Project-Directions[Project-Directions] for next step
+* See link:Project-Directions[Project-Directions] for next steps
 
 == TCK Results:
 
