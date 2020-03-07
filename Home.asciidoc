@@ -2,6 +2,11 @@
 
 * See link:Project-Directions[Project-Directions] for next step
 
-=== TCK Results:
+== TCK Results:
 
 * Link to link:TCKResults[TCK Results].
+
+== Links:
+
+* https://projects.eclipse.org/projects/ee4j.batch[Project Home]
+* https://projects.eclipse.org/proposals/jakarta-batch[Original Jakarta Batch proposal]
