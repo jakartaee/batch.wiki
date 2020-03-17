@@ -24,3 +24,6 @@ At the same time, we try to transparently link to the old issues and discussions
 
 === Other Ways To Contribute 
 See https://github.com/eclipse-ee4j/batch-api/wiki/Ways-To-Contribute[here].
+
+=== References
+https://projects.eclipse.org/proposals/jakarta-batch[Original EE4J project proposal]
