@@ -14,7 +14,9 @@
 == Notes on Copyrights:
 
 1. For small updates to existing parts under IBM copyright, just update the year:
- `Copyright 2012, 2020 International Business Machines Corp.`
+
+  Copyright 2012, 2020 International Business Machines Corp.
+
 2. For new parts (get into the x,y habit):
- `Copyright 2020, 2020 Contributors to the Eclipse Foundation”
-“Copyright 2020 Contributors to the Eclipse Foundation”. 
+
+  Copyright 2020, 2020 Contributors to the Eclipse Foundation
