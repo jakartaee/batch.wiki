@@ -13,10 +13,12 @@
 
 == Notes on Copyrights:
 
-1. For small updates to existing parts under IBM copyright, just update the year:
+See https://www.eclipse.org/projects/handbook/#ip-copyright-headers[here] in the Eclipse Handbook for reference.
 
-  Copyright 2012, 2020 International Business Machines Corp.
+1. For small updates to existing parts under IBM copyright, just update the year and add "and others" (if you care to).
++
+`Copyright 2012, 2020 International Business Machines Corp. and others`
 
 2. For new parts (get into the x,y habit):
-
-  Copyright 2020, 2020 Contributors to the Eclipse Foundation
++
+`Copyright (c) {year} {owner}[ and others]`
