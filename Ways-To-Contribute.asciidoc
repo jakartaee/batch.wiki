@@ -11,6 +11,12 @@ At this point the project has not collectively prioritized anything, so these ar
 * labels of api/tck issues
 * Reading through legacy issues to decide which ones to reopen
 
+**Code formatting** 
+
+* Tabs/whitespace, Java style/formatting - let's do as a one-time mass replacement.
+* Enforcement/checks during build?
+** Check copyrights too?
+
 **TCK**
 
 * convert to Arquillian?
