@@ -1,4 +1,4 @@
-== Other Ways To Contribute
+== Other Ways To Contribute (for both API / TCK projects)
 
 (The "Other" refers to the "everything else" except working on new spec/API features and corresponding TCK tests).  
 
