@@ -8,14 +8,17 @@ At this point the project has not collectively prioritized anything, so these ar
 
 **Organization**
 
-* labels of api/tck issues
 * Reading through legacy issues to decide which ones to reopen
 
 **Code formatting** 
 
 * Tabs/whitespace, Java style/formatting - let's do as a one-time mass replacement.
-* Enforcement/checks during build?
-** Check copyrights too?
+**  Enforcement/checks during build?  Check copyrights too?
+* IDEAS:  
+** https://maven.apache.org/plugins/maven-checkstyle-plugin/
+** eclipse-settings-maven-plugin as with https://gist.github.com/dashorst/b80f4a8a13fb945a41e5f7b2ffc7e31f
+** What are other Jakarta projects using?
+
 
 **TCK**
 
