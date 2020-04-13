@@ -13,6 +13,7 @@ At this point the project has not collectively prioritized anything, so these ar
 **Code formatting** 
 
 * Tabs/whitespace, Java style/formatting - let's do as a one-time mass replacement.
+** As of now, the batch-tck master branch uses IDEA formatting shown here:  https://gist.github.com/thadumi/ffafd8f1273247cf30dd50e10b575baf.
 **  Enforcement/checks during build?  Check copyrights too?
 * IDEAS:  
 ** https://maven.apache.org/plugins/maven-checkstyle-plugin/
