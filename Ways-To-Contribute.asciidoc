@@ -25,7 +25,11 @@ At this point the project has not collectively prioritized anything, so these ar
 
 * convert to Arquillian?
 **  e.g. see https://github.com/eclipse-ee4j/jsonb-api/pull/221[here] where the JSONB TCK was converted.
-** Note https://github.com/arquillian/arquillian-core/issues/137[this conversation] where some issues integrating JUnit 5 and Arquillian have been raised.  Would this affect porting the Batch TCK?  
+
+* use JUnit 5?
+** Note https://github.com/arquillian/arquillian-core/issues/137[this conversation] where some issues integrating JUnit 5 and Arquillian have been raised.  Would this affect porting the Batch TCK?
+
+* https://www.eclipse.org/lists/jakartabatch-dev/msg00098.html[this conversation] discusses about what to do in Batch TCK
 
 **Build/Doc**
 
